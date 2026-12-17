@@ -9,6 +9,8 @@ meta-análise, análise geográfica (mapas), dashboards e análise qualitativa d
 
 **[📘 Manual do utilizador (PDF, cerca de 3 MB)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Manual_do_ONJOapp.pdf)** — também vem dentro do ZIP.
 
+**[🎬 Vídeo: como instalar e ativar o ONJOapp (4 min)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Como_instalar_e_ativar_ONJOapp.mp4)** — descarregar, extrair, abrir, comprar e ativar a licença.
+
 ## Como usar
 
 1. Descompacte **todo** o ZIP para uma pasta (botão direito → **Extrair tudo…**), por exemplo `Documentos\ONJOapp`.
