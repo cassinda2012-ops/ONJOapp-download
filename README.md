@@ -1,15 +1,29 @@
 # ONJOapp — Análise estatística e qualitativa de dados
 
 Programa para Windows 10/11 (64 bits): estatística descritiva e inferencial, regressão, probabilidades e genética,
-meta-análise, análise geográfica (mapas), dashboards e análise qualitativa de textos.
+meta-análise, análise geográfica (mapas), dashboards, análise qualitativa de textos e análise económica e financeira
+(com folha de salários, IRT, INSS e recibos de vencimento).
 
 ## Descarregar
 
 **[⬇ Descarregar o ONJOapp (ZIP, cerca de 100 MB)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/ONJOapp_portatil_sem_licenca.zip)**
 
-**[📘 Manual do utilizador (PDF, cerca de 3 MB)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Manual_do_ONJOapp.pdf)** — também vem dentro do ZIP.
+**[📘 Manual do utilizador (PDF, cerca de 4 MB)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Manual_do_ONJOapp.pdf)** — também vem dentro do ZIP.
 
 **[🎬 Vídeo: como instalar e ativar o ONJOapp (4 min)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Como_instalar_e_ativar_ONJOapp.mp4)** — descarregar, extrair, abrir, comprar e ativar a licença.
+
+**[🎬 Vídeo: folha de salários, IRT, INSS e recibos de vencimento (5 min)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Folha_de_salarios_ONJOapp.mp4)** — entidade e logótipo, funcionários, taxas, subsídios, horas extraordinárias, faltas e recibos para imprimir.
+
+**[📗 Guia: economia, finanças e folha de salários (PDF, 8 páginas)](https://github.com/cassinda2012-ops/ONJOapp-download/releases/latest/download/Guia_folha_de_salarios_ONJOapp.pdf)**
+
+## Novidades da versão 1.2
+
+- Nova categoria **Análise económica e financeira**: matemática financeira, plano de amortização, avaliação de
+  investimentos (VAL, TIR), ponto de equilíbrio, rácios financeiros, crescimento de séries, rendibilidade e risco,
+  desigualdade (Gini) e elasticidade da procura.
+- **Folha de salários**: IRT (tabela editável ou taxa única), INSS, subsídios de férias e de Natal, horas
+  extraordinárias e faltas, salário líquido, mapa de encargos e **recibos de vencimento para imprimir** com o
+  logótipo da entidade.
 
 ## Como usar
 
