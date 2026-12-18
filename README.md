@@ -23,7 +23,7 @@ meta-análise, análise geográfica (mapas), dashboards, análise qualitativa de
   desigualdade (Gini) e elasticidade da procura.
 - **Folha de salários**: IRT (tabela editável ou taxa única), INSS, subsídios de férias e de Natal, horas
   extraordinárias e faltas, salário líquido, mapa de encargos e **recibos de vencimento para imprimir** com o
-  logótipo da entidade.
+  logótipo da entidade (1 ou 2 por folha, ou em 2 vias: original para a entidade e duplicado para o trabalhador).
 
 ## Como usar
 
